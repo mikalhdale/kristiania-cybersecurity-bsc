@@ -2,7 +2,7 @@
 
 Academic work completed during my Bachelor's degree in Cybersecurity at Kristiania University College, Bergen (2024–2027).
 
-🔗 [LinkedIn](https://www.linkedin.com/in/mikalhdale/) | [Portfolio](https://github.com/mikalhdale/cybersecurity-portfolio)
+🔗 [LinkedIn](https://www.linkedin.com/in/mikalhdale/)
 
 ---
 
