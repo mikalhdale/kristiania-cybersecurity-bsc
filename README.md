@@ -30,7 +30,7 @@ Academic work completed during my Bachelor's degree in Cybersecurity at Kristian
 
 ## Semester 4 (Elective courses) – Spring 2026
 - PG4200 – Algorithms and Data Structures | A
-- PGR107 – Python Programming | Pending
+- PGR107 – Python Programming | A
 - PGR216 – AI and Cybersecurity Applications | B
 
 ---
