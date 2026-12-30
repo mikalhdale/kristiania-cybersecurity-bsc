@@ -36,7 +36,9 @@ Academic work completed during my Bachelor's degree in Cybersecurity at Kristian
 ---
 
 ## Semester 5 – Autumn 2026
-*Upcoming*
+- GRC1100 – Governance, Risk and Compliance | A
+- IOS3100 – IoT/OT Security | B
+- PRO203 – Agile Project | Grade pending
 
 ---
 
